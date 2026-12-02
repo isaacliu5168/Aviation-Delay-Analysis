@@ -24,7 +24,7 @@ Understanding these patterns provides actionable insights for:
 This analysis uses the **Bureau of Transportation Statistics (BTS) Airline_Delay_Cause Dataset** for November 2025.
 
 **Key Tables Used:**
-- `Aviation_Delay_causes_Final_Project_VF.csv`: Airline/Airports delay data including dalyed times and root causes
+- `Aviation_Delay_causes_Final_Project_VF.csv`: Airline/Airports delay data including delayed times and root causes
 - `Download_Column_Definitions.xlsx`: Official BTS data dictionary for all variables
 
 ---
@@ -76,9 +76,9 @@ Linear regression returned an R² of 0.009, meaning flight volume explains less 
 
 ### 3. Wide Performance Gap Between Carriers
 The worst carrier averaged 35+ minutes of delay per flight while the best averaged 
-under 8 minutes.It's almost 4 times longer.
+under 8 minutes. It's almost 4 times longer.
 
-G7 is Go jet Airline with 37.2 mins delay per flight.
+G7 is GoJet Airlines with 37.2 mins delay per flight.
 QX is Horizon Air with 7.4 mins delay per flight.
 
 <img src="PLOT_03AADbC.png" alt="Performance by carriers" width="1000">
@@ -99,7 +99,7 @@ Weather vs NAS Delay Plot
 
 ### 5. Correlation between two delay causes
 <img src="PLOT_06DCCM.png" alt="Correlation between delay causes" width="1000">
-This grpah is the correlation between two delay causes. The strongest relationship - Carrier & Late Aircraft 0.88 - shows when carriers fall behind operationally, it directly affects the on time rate the aircraft (which cause late aricraft delay problems). Security is the weakest across the board. Security highest correlation is only 0.5 with late aricraft, and 0.27 with weather. It really operates independetly with small to little correlation with others.
+This graph is the correlation between two delay causes. The strongest relationship - Carrier & Late Aircraft 0.88 - shows when carriers fall behind operationally, it directly affects the on time rate the aircraft (which causes late aircraft delay problems). Security is the weakest across the board. Security highest correlation is only 0.5 with late aircraft, and 0.27 with weather. It really operates independently with small to little correlation with others.
 
 
 
@@ -110,7 +110,7 @@ This grpah is the correlation between two delay causes. The strongest relationsh
 1. Copy this repository to your local machine
 2. Download `Aviation_Delay_causes_Final_Project_VF.csv` and `Download_Column_Definitions.xlsx` and place them 
    in the root directory
-3. Open `aviation_analysis.R` in RStudio
+3. Open `aviation_delay_analysis_Code_V1.R` in RStudio
 4. Install required packages if needed:
 ```r
 install.packages(c("tidyverse", "plotly", "corrplot", "scales", "broom", "readxl"))
